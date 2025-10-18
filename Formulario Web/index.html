@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página com Telas e Formulários</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Tela de Login -->
+  <div id="login-screen" class="screen active">
+    <h2>Login</h2>
+    <form id="login-form">
+      <input type="text" id="login-user" placeholder="Usuário" required />
+      <input type="password" id="login-pass" placeholder="Senha" required />
+      <button type="submit">Entrar</button>
+    </form>
+    <p>Não tem conta? <a href="#" onclick="showScreen('register-screen')">Cadastrar</a></p>
+  </div>
+
+  <!-- Tela de Cadastro -->
+  <div id="register-screen" class="screen">
+    <h2>Cadastro</h2>
+    <form id="register-form">
+      <input type="text" id="register-user" placeholder="Usuário" required />
+      <input type="password" id="register-pass" placeholder="Senha" required />
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p>Já tem conta? <a href="#" onclick="showScreen('login-screen')">Entrar</a></p>
+  </div>
+
+  <!-- Tela Principal -->
+  <div id="main-screen" class="screen">
+    <h2>Bem-vindo!</h2>
+    <p>Você está logado.</p>
+    <button onclick="logout()">Sair</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
